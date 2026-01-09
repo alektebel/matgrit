@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string correct
+string incorrect
+string next
+string start_test
+string submit
+string tab_progress
+string tab_settings
+string tab_test
+style Theme.Matgrit
